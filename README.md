@@ -1,16 +1,22 @@
-## Hi there 👋
+## 👋 Hi, I'm Dikshya Maharjan
 
-<!--
-**Dikshya-maharjan/Dikshya-maharjan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Bachelor's in Computer Application (BCA) student  
+💻 Passionate about building web applications  
 
-Here are some ideas to get you started:
+🔧 Skills:
+- Frontend: HTML, CSS, JavaScript  
+- Backend: PHP  
+- Programming: Java (basic)  
+- Tools: Git, Figma  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📱 Currently learning:
+- React
+- Android Development  
+
+🎯 Goal:
+To secure an internship where I can apply my skills, learn from real projects, and grow as a developer  
+
+🎨 Hobbies:
+Portrait drawing & acrylic painting  
+
+📫 Open to collaboration and learning opportunities!
