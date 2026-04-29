@@ -5,12 +5,11 @@
 
 🔧 Skills:
 - Frontend: HTML, CSS, JavaScript  
-- Backend: PHP  
+- Backend: PHP(basic)
 - Programming: Java (basic)  
 - Tools: Git, Figma  
 
 📱 Currently learning:
-- React
 - Android Development  
 
 🎯 Goal:
