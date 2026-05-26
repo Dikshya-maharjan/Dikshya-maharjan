@@ -10,7 +10,7 @@
 - Tools: Git, Figma  
 
 📱 Currently learning:
-- Android Development  
+- Core PHP  
 
 🎯 Goal:
 To secure an internship where I can apply my skills, learn from real projects, and grow as a developer  
